@@ -128,6 +128,8 @@ export const experiences: ExperienceItem[] = [
       "At the Apple Developer Academy @ BINUS in Bali, I immerse myself in an intensive 10-month professional fellowship centered on Challenge-Based Learning (CBL), human-centered design, and native Apple platform engineering. From deep exploratory research to shipping multi-platform applications, I collaborate in multidisciplinary teams to craft software that balances technical precision with genuine human empathy.",
     skills: [
       "Swift & SwiftUI",
+      "FoundationModels (Apple Intelligence)",
+      "Metal Shaders & CoreHaptics",
       "SwiftData & CoreData",
       "ActivityKit (Live Activities & Dynamic Island)",
       "WidgetKit",
@@ -142,7 +144,7 @@ export const experiences: ExperienceItem[] = [
     ],
     metrics: [
       {
-        value: "6+",
+        value: "7+",
         label: "CBL Challenges",
         sublabel: "From research to delivery",
       },
@@ -163,8 +165,8 @@ export const experiences: ExperienceItem[] = [
       },
     ],
     officialBullets: [
-      "Completed more than 6 project-based challenges progressing from user research and ideation to production-oriented iOS development and independent product delivery.",
-      "Built and shipped 4 iOS applications to the App Store using Swift, SwiftUI, ActivityKit, and Apple frameworks, including a group trip-tracking application backed by Go and PostgreSQL.",
+      "Completed 7+ project-based challenges progressing from user research and ideation to production-oriented iOS development and independent product delivery.",
+      "Built and shipped 4 iOS applications to the App Store (plus active TestFlight betas) using Swift, SwiftUI, Apple Intelligence, Metal, ActivityKit, and Apple frameworks, including a group trip-tracking application backed by Go and PostgreSQL.",
       "Applied user-centered design and iterative development through stakeholder interviews, prototyping, usability testing, design critiques, and feedback-driven product iteration across multiple domains.",
     ],
     storySections: [
@@ -192,7 +194,7 @@ export const experiences: ExperienceItem[] = [
         title: "Engineering Native iOS & Full-Stack Systems",
         lead: "Architecting reliable, high-performance applications that delight users across the Apple platform.",
         paragraphs: [
-          "Over the course of the fellowship, I designed, architected, and shipped 4 native iOS applications to the App Store and TestFlight. I prioritized modern Apple frameworks—SwiftUI for declarative, fluid interfaces, SwiftData for offline-first local persistence, and ActivityKit for glanceable Lock Screen Live Activities and Dynamic Island experiences.",
+          "Over the course of the fellowship, I designed, architected, and shipped 5 native iOS applications to the App Store and TestFlight—including Your Space, fraqments, Kinario, Omawe, and Nomi. I prioritized modern Apple frameworks—SwiftUI for declarative, fluid interfaces, FoundationModels and Metal for on-device intelligence and GPU shaders, SwiftData for offline-first local persistence, and ActivityKit for glanceable Lock Screen Live Activities and Dynamic Island experiences.",
           "For Omawe—our group trip-tracking application—I architected a high-performance backend using Go and PostgreSQL with PostGIS extension. This full-stack system processes real-time geofenced coordinates, calculates member proximity, and delivers sub-2-second updates to clients while strictly preserving battery health and traveler privacy through time-boxed sessions.",
         ],
         keyPoints: [
@@ -232,7 +234,7 @@ export const experiences: ExperienceItem[] = [
     gallery: [
 
     ],
-    relatedAppIds: ["fraqments", "kinario", "omawe", "nomi", "bloobook", "newblie"],
+    relatedAppIds: ["Your Space", "fraqments", "kinario", "omawe", "nomi", "bloobook", "newblie"],
     reflection:
       "The Apple Developer Academy shifted my perspective from being someone who merely writes code to becoming a well-rounded product builder. Learning and working across design, technology, and project management taught me how to collaborate seamlessly in multidisciplinary teams, lead agile sprints, and deliver cohesive products from ideation to production.",
   },

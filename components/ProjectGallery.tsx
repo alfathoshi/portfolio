@@ -12,7 +12,7 @@ export type GalleryScreenshotItem = {
 
 export interface ProjectGalleryProps {
   items: GalleryScreenshotItem[];
-  color?: "emerald" | "purple" | "sky" | "amber";
+  color?: "emerald" | "purple" | "sky" | "amber" | "periwinkle";
   layout?: "landscape" | "portrait" | "mixed-nomi";
 }
 
@@ -46,22 +46,26 @@ export const ProjectGallery: React.FC<ProjectGalleryProps> = ({
   };
 
   const badgeColorClass =
-    color === "purple"
-      ? "text-purple-600 dark:text-purple-400"
-      : color === "sky"
-        ? "text-sky-600 dark:text-sky-400"
-        : color === "amber"
-          ? "text-amber-600 dark:text-amber-400"
-          : "text-emerald-600 dark:text-emerald-400";
+    color === "periwinkle"
+      ? "text-[#365FA8] dark:text-[#C2D8FF]"
+      : color === "purple"
+        ? "text-purple-600 dark:text-purple-400"
+        : color === "sky"
+          ? "text-sky-600 dark:text-sky-400"
+          : color === "amber"
+            ? "text-amber-600 dark:text-amber-400"
+            : "text-emerald-600 dark:text-emerald-400";
 
   const activeDotClass =
-    color === "purple"
-      ? "bg-purple-600 dark:bg-purple-400"
-      : color === "sky"
-        ? "bg-sky-600 dark:bg-sky-400"
-        : color === "amber"
-          ? "bg-amber-600 dark:bg-amber-400"
-          : "bg-emerald-600 dark:bg-emerald-400";
+    color === "periwinkle"
+      ? "bg-[#365FA8] dark:bg-[#C2D8FF]"
+      : color === "purple"
+        ? "bg-purple-600 dark:bg-purple-400"
+        : color === "sky"
+          ? "bg-sky-600 dark:bg-sky-400"
+          : color === "amber"
+            ? "bg-amber-600 dark:bg-amber-400"
+            : "bg-emerald-600 dark:bg-emerald-400";
 
   return (
     <div className="relative group">

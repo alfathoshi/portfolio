@@ -75,6 +75,8 @@ export const ExperienceModal: React.FC<ExperienceModalProps> = ({
     const isDark = currentTheme === "dark";
 
     switch (t) {
+      case "your space":
+        return "/AppIcon/yourspace.webp";
       case "fraqments":
         return isDark
           ? "/AppIcon/fraqments-dark.webp"
@@ -99,7 +101,9 @@ export const ExperienceModal: React.FC<ExperienceModalProps> = ({
   // Related projects if available
   const relatedApps = experience.relatedAppIds
     ? projects.filter((p) =>
-      experience.relatedAppIds?.includes(p.title.toLowerCase())
+      experience.relatedAppIds?.some(
+        (id) => id.toLowerCase() === p.title.toLowerCase()
+      )
     )
     : [];
 

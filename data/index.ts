@@ -71,6 +71,27 @@ export const gridItems = [
 
 export const projects = [
   {
+    id: 9,
+    tag: "Celestial AI Journal App",
+    title: "Your Space",
+    des: "Your Space solves the friction of rereading past journals by turning entries into an Obsidian-inspired constellation where tags and 100% on-device Apple Intelligence connect the dots. Instead of scrolling a flat feed, it summarizes your memories into engaging Monthly Constellations, Overviews, Biggest Themes, Emotional Landscapes, and random raw Snippets—all processed locally on your iPhone with optional personal iCloud backup.",
+    img: "/yourspace/yourspace_constellation.webp",
+    screenshots: [
+      "/yourspace/yourspace_constellation.webp",
+      "/yourspace/yourspace_entry.webp",
+      "/yourspace/yourspace_summary.webp",
+      "/yourspace/yourspace_emotional_landscape.webp",
+      "/yourspace/yourspace_monthly_constellation.webp",
+      "/yourspace/yourspace_weekly_stars.webp",
+      "/yourspace/yourspace_biggest_theme.webp",
+      "/yourspace/yourspace_insight.webp",
+      "/yourspace/yourspace_snippet.webp",
+    ],
+    iconLists: ["/swift.svg", "/swiftui.webp", "/swiftdata.webp"],
+    link: "https://testflight.apple.com/join/TPhWWN4r",
+    privacyPolicy: "https://www.lanjutbelajar.com/yourspace-privacy-policy",
+  },
+  {
     id: 8,
     tag: "Moments Journal App",
     title: "fraqments",
@@ -277,7 +298,7 @@ export const workExperience = [
     role: "Learner",
     location: "Kuta, Bali",
     period: "March 2026 – Present",
-    desc: "Completed 6+ project-based challenges, shipping 4 iOS applications to the App Store using Swift, SwiftUI, ActivityKit, and Go/PostgreSQL backend.",
+    desc: "Completed 7+ project-based challenges, shipping 5 iOS applications to the App Store using Swift, SwiftUI, Apple Intelligence, Metal, ActivityKit, and Go/PostgreSQL backend.",
     className: "md:col-span-2",
     thumbnail: "/ada_bali.webp",
   },
